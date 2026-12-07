@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Harbor Park Kickoff — Ember FC vs Tide FC</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #0d1b2e; }
+  body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    color: #e8eef7;
+    padding: 12px;
+  }
+  h1 {
+    margin: 0 0 4px;
+    font-size: 22px;
+    letter-spacing: 0.04em;
+  }
+  h1 span { color: #ffd166; }
+  p.sub { margin: 0 0 12px; font-size: 13px; color: #8fa3bf; }
+  #wrap {
+    position: relative;
+    width: min(960px, 96vw);
+    box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: auto;
+    cursor: crosshair;
+    background: #35944f;
+  }
+  #help {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #b9c7dc;
+    text-align: center;
+    line-height: 1.6;
+  }
+  #help b { color: #ffd166; }
+  kbd {
+    background: #1c2f4a;
+    border: 1px solid #3a5578;
+    border-bottom-width: 2px;
+    border-radius: 4px;
+    padding: 1px 6px;
+    font-family: inherit;
+    font-size: 12px;
+    color: #fff;
+  }
+</style>
+</head>
+<body>
+  <h1>HARBOR PARK <span>KICKOFF</span></h1>
+  <p class="sub">Ember FC vs Tide FC &middot; an original 5-a-side soccer game &middot; 2-minute match, first to 3 wins</p>
+  <div id="wrap">
+    <canvas id="game" width="960" height="600"></canvas>
+  </div>
+  <p id="help">
+    <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or <kbd>&larr;</kbd><kbd>&uarr;</kbd><kbd>&darr;</kbd><kbd>&rarr;</kbd> move &middot;
+    <kbd>Shift</kbd> sprint (watch stamina) &middot;
+    <kbd>Space</kbd> shoot &middot; <kbd>C</kbd> pass &middot; <kbd>Tab</kbd> switch player<br>
+    Or click the pitch to run there — click while holding the ball to kick toward the click.
+    <b>Enter</b> starts the match.
+  </p>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
